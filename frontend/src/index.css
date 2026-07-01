@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f8fafc] text-gray-900 dark:bg-dark-bg dark:text-dark-text transition-colors duration-300;
+    /* Optional: Subtle grid background for dark mode to look more technical */
+  }
+
+  .dark body {
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(16, 185, 129, 0.04), transparent 25%),
+      radial-gradient(circle at 85% 30%, rgba(59, 130, 246, 0.04), transparent 25%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 dark:bg-dark-card/60 backdrop-blur-md border border-white/20 dark:border-dark-border shadow-glass transition-all duration-300 hover:shadow-xl;
+  }
+
+  .glass-panel {
+    @apply bg-white/80 dark:bg-[#111827]/80 backdrop-blur-xl border-r border-white/20 dark:border-dark-border;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-gray-600;
+}
