@@ -73,8 +73,6 @@ npm run dev
 ```
 The frontend application will be available at `http://localhost:5173`.
 
-## Screenshots
-*(Save your screenshots in the `/screenshots` directory)*
 
 ## Future Scope
 - **Advanced Forecasting**: Implement more complex models like ARIMA or Prophet for time-series forecasting.
